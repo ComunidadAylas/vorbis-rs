@@ -97,7 +97,7 @@ jobs:
 
       - name: 🧰 Install static analysis and documentation tools
         if: matrix.target == 'x86_64-unknown-linux-gnu'
-        uses: taiki-e/install-action@9f78f439ff4ba5688fff80825994fe9316579347 # v2
+        uses: taiki-e/install-action@ddbdb3c12fbe943b2930a6348dda5ca57d70454f # v2
         with:
           tool: cargo-docs-rs,clippy-sarif,sarif-fmt
 
